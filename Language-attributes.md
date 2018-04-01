@@ -15,3 +15,5 @@ Fields that are declared but not initialized will be set to a reasonable default
 Local variables are slightly different; the compiler never assigns a default value to an uninitialized local variable. If you cannot initialize your local variable where it is declared, make sure to assign it a value before you attempt to use it. Accessing an uninitialized local variable will result in a compile-time error.
 
 A literal is the source code representation of a fixed value; literals are represented directly in your code without requiring computation.
+
+source: Java Tutorials - Learning the Java Language Trail
